@@ -315,6 +315,10 @@ body {
     color: #e5e7eb;
 }
 
+.contact .section-title {
+    color: #ffffff;
+}
+
 .contact-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
